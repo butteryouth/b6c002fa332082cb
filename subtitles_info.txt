@@ -1,0 +1,106 @@
+# Subtitles for Teen.Titans.Go.S02E12.Road.Trip.&.The.Best.Robin.1080p.N
+
+Language: eng
+Title: SDH
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/ff60c80c8246cfb05dc73cea9b02aa53.srt
+Filename: ff3453a459251a28_eng_0.srt
+
+--------------------------------------------------------------------------------
+
+Language: ara
+Title: Subtitle 2
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/2231cf81bc50f8b0832519012dac89bb.srt
+Filename: d6817ee169ed8152_ara_1.srt
+
+--------------------------------------------------------------------------------
+
+Language: ger
+Title: Subtitle 3
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/4fa129ffe56c20c6645916760cd9360c.srt
+Filename: 63b42a0fd929e302_ger_2.srt
+
+--------------------------------------------------------------------------------
+
+Language: spa
+Title: Subtitle 4
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/f872c6294a4550e8530a8d9a99248c38.srt
+Filename: 0d67aa1894d14c31_spa_3.srt
+
+--------------------------------------------------------------------------------
+
+Language: spa
+Title: Europe
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/143e1324f0f2cbeaca8f60dea4b6ff4a.srt
+Filename: cf1d68c3f5842f37_spa_4.srt
+
+--------------------------------------------------------------------------------
+
+Language: fre
+Title: Subtitle 6
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/3957971b96b760f03e53fad8c9b7165a.srt
+Filename: a1f05e0ed5fcfeaa_fre_5.srt
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: Subtitle 7
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/90702ae2a5a442403368f37ab93f5d7c.srt
+Filename: a371853b26e56807_jpn_6.srt
+
+--------------------------------------------------------------------------------
+
+Language: kor
+Title: Subtitle 8
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/4fcbb6992cd41ed162dd49233af34020.srt
+Filename: 8a3a15ec26cb8794_kor_7.srt
+
+--------------------------------------------------------------------------------
+
+Language: dut
+Title: Subtitle 9
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/a7be879c3ed49d4b7224f97dd7608378.srt
+Filename: b8f73c154423a61c_dut_8.srt
+
+--------------------------------------------------------------------------------
+
+Language: pol
+Title: Subtitle 10
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/a4621f10c8767d52232fd5974570e4aa.srt
+Filename: a7c7b7ba4d842c07_pol_9.srt
+
+--------------------------------------------------------------------------------
+
+Language: por
+Title: Subtitle 11
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/cdbc45d023c19c762c46ca997d3b5e40.srt
+Filename: eb9d30430e63c8c7_por_10.srt
+
+--------------------------------------------------------------------------------
+
+Language: por
+Title: Brazil
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/661b627ccec619fc398cb932041a93ac.srt
+Filename: 05c2d3c36a5fafb6_por_11.srt
+
+--------------------------------------------------------------------------------
+
+Language: tur
+Title: Subtitle 13
+Format: srt (subrip)
+URL: https://user-images.lasyhost.tech/subtitles/f01a2039fbee778db73fdfd6b7135e7b.srt
+Filename: 6ab59930b9c2367a_tur_12.srt
+
+--------------------------------------------------------------------------------
+
